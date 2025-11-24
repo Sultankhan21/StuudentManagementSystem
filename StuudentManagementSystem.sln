@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StuudentManagementSystem", "StuudentManagementSystem\StuudentManagementSystem.csproj", "{D50F3290-E5F8-43D6-8E48-69AEED0EAD16}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D50F3290-E5F8-43D6-8E48-69AEED0EAD16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D50F3290-E5F8-43D6-8E48-69AEED0EAD16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D50F3290-E5F8-43D6-8E48-69AEED0EAD16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D50F3290-E5F8-43D6-8E48-69AEED0EAD16}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4BE2200C-4DA5-4481-A717-08A274EDD847}
+	EndGlobalSection
+EndGlobal
